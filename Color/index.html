@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ko">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,71 +8,124 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js"></script>
 </head>
+
 <body>
     <!-- 상단 헤더 -->
-     
-     <h class="site-header">
+
+    <header class="site-header">
         <div class="header-inner">
-     <h1>배색노트<span>PALETTE NOTE</span></h1>
-     <p>사계절과 상황별 무드에 맞춘 컬러 조합 큐레이션 </p>
+            <h1>🎨 배색노트<span>PALETTE NOTE</span></h1>
+            <p>사계절과 상황별 무드에 맞춘 컬러 조합 큐레이션🎨 </p>
         </div>
-  
-</header>
+
+    </header>
 
 
-<!-- 선택 메뉴(계절+무드) -->
+    <!-- 선택 메뉴(계절+무드) -->
 
-<nav class="filter-bar">
-    <div class="filter-inner">
-        <!-- 계절 -->
-         <div class="menu-group">
-         <span class="group-label">계절별</span>
-        <button type="button" data-season="all">전체</button>
-        <button type="button" data-season="spring">봄</button>
-        <button type="button" data-season="summer">여름</button>
-        <button type="button" data-season="autumn">가을</button>
-        <button type="button" data-season="winter">겨울</button>
-    </div>
+    <nav class="filter-bar">
+        <div class="filter-inner">
+            <!-- 계절 -->
+            <div class="menu-group">
+                <span class="group-label">계절별</span>
+                <button type="button" class="active" data-season="all">🎨 전체</button>
+                <button type="button" data-season="spring">🌸 봄</button>
+                <button type="button" data-season="summer">🌊 여름</button>
+                <button type="button" data-season="autumn">🍁 가을</button>
+                <button type="button" data-season="winter">❄️ 겨울</button>
+            </div>
 
-    <!-- 무드 -->
-     <div class="menu-group">
-        <span class="group-label">무드별</span>
-        <button type="button" class="filter-btn" data-category="pastel">모던.심플</button>
-        <button type="button" class="filter-btn" data-category="vivid">레트로</button>
-        <button type="button" class="filter-btn" data-category="muted">비비드</button>
-        <button type="button" class="filter-btn" data-category="dark">파스텔</button>
+            <!-- 무드 -->
+            <div class="menu-group">
+                <span class="group-label">무드별</span>
+                <button type="button" class="active" data-category="all">✨ 전체</button>
+                <button type="button" class="filter-btn" data-category="modern">⬜ 모던.심플</button>
+                <button type="button" class="filter-btn" data-category="retro">📻 레트로</button>
+                <button type="button" class="filter-btn" data-category="vivid">🌈 비비드</button>
+                <button type="button" class="filter-btn" data-category="pastel">🍬 파스텔</button>
+            </div>
         </div>
-    </div>
-</nav>
+    </nav>
 
 
 
-<!-- 메인 좌:목록 우:미리보기-->
- <main>
-    <section id="palette-list">
-        <div class="section-top">
-            <h2 id="current-section">전체 시즌 배색</h2>
-            <span id="palette-count">총 0개 조합</span>
-        </div>
-        <div id="card-container">
+    <!-- 메인 좌:목록 우:미리보기-->
+    <main>
+        <section id="palette-list">
+            <div class="section-top">
+                <h2 id="current-section">전체 시즌 색상</h2>
+                <span id="palette-count">총 0개 조합</span>
+            </div>
+            <div id="card-container">
+            </div>
+        </section>
 
-        </div>
- </section>
+        <!-- 우측: 배색 미리보기 -->
+        <aside id="preview-area">
+            <div class="preview-header">
+                <h2 id="preview-title">미리보기</h2>
+                <button type="button" id="rotate-btn">↻ 순서 바꾸기</button>
+                <button type="button" id="clear-btn">🗑️ 비우기</button>
+            </div>
 
- <!-- 우측: 배색 미리보기 -->
-  <aside id="preview-area">
-    <div class="preview-header">
-        <h2 id="preview-title">배색 미리보기</h2>
-        <button type="button" id="rotate-btn">↻순서 바꾸기</button>
-         </div>
-    </aside>
-  </main>
+            <div id="preview-box">
+                <p>마음에 드는 색상을 골라보세요. <br>색상을 확인할 수 있어요.</p>
 
-  <!-- 하단 -->
-   <footer>
-    <p>웹프로그래밍 프로젝트 | 배색노트</p>
-   </footer>
+            </div>
+            <!-- 코디쪽 -->
+            <div id="outfit-box">
+                <div class="outfit-head-line">
+                    <h3>상의 · 하의 코디</h3>
+                    <button type="button" id="outfit-reset">↻ 코디 초기화</button>
+                </div>
 
-    
+                <div class="outfit-slot" id="slot-top" data-part="top">
+                    <h4>상의 (Top)</h4>
+                    <div class="slot-stage slot-stage-on">
+                        <div class="tshirt">
+                            <div class="top-row">
+                                <div class="sleeve-left part-top"></div>
+                                <div class="top-shoulder part-top">
+                                    <div class="neck"></div>
+                                </div>
+                                <div class="sleeve-right part-top"></div>
+                            </div>
+                            <div class="top-body part-top"></div>
+                        </div>
+                    </div>
+                    <span class="outfit-label" id="top-label">상의: -</span>
+                </div>
+
+                <div class="outfit-slot" id="slot-bottom" data-part="bottom">
+                    <h4>하의 (Bottom)</h4>
+                    <div class="slot-stage">
+                        <div class="pants">
+                            <div class="waist part-bottom"></div>
+                            <div class="pants-legs">
+                                <div class="leg-left part-bottom">
+                                    <div class="pocket"></div>
+                                </div>
+                                <div class="leg-right part-bottom"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="outfit-label" id="bottom-label">하의: -</span>
+                </div>
+
+                <p id="outfit-guide">색상을 클릭하여 상의/하의에 지정해보세요</p>
+
+                <div id="outfit-suggest"></div>
+            </div>
+        </aside>
+    </main>
+
+    <!-- 하단 -->
+    <footer>
+        <p>웹프로그래밍 프로젝트 | 배색노트</p>
+        <p id="total-info">총 8개의 계절별 색 조합</p>
+    </footer>
+
+
 </body>
+
 </html>
