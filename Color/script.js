@@ -542,6 +542,7 @@ window.onload = function () {
         renderPreview();
     });
 
+    
     // 초기화면 출력
     totalInfo.textContent = "총 " + palettes.length + "개의 계절별 색 조합";
     renderCards();

@@ -9,14 +9,25 @@ body {
     background-color: white;
     color: black;
     line-height: 2.0;
-
+    background-image:url('style.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: ivory;
+    color: darkslategray;
+    line-height: 1.8;
+    
+   
 }
+
+
 
 /* 상단헤더 */
 .site-header {
-    border-bottom: 1px solid lightgray;
-    padding: 45px 0;
-    background-color: lightcyan;
+   
+    padding: 45px 0 40px 0;
+    background-color: transparent;
 }
 
 .header-inner,
@@ -27,29 +38,40 @@ main {
 }
 
 .site-header h1 {
-    font-size: 28px;
-    font-family: 'Nanum Myeongjo', serif;
+    font-size: 30px;
+    font-family: 'Nanum Myeongjo', 'Batang', serif;
+    font-weight: bold;
+    color: black;
+    
 
 }
 
 .site-header h1 span {
+    
     font-size: 15px;
-    color: gray;
-    margin-left: 8px;
+    color: dimgray;
+    margin-left: 10px;
 
 }
 
 .site-header p {
+    font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
     font-size: 15px;
-    color: gray;
-    margin-top: 14px;
+    color: darkslategray;
+    margin-top: 10px;
 }
 
 
 .filter-bar {
-    background-color: white;
-    border-bottom: 1px solid lightgray;
+    background-color: transparent;
     padding: 15px 0;
+}
+
+.filter.inner{
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 14px;
+    padding: 16px 20px;
 }
 
 .menu-group {
@@ -64,21 +86,22 @@ main {
 
 .group-label {
     float: left;
-    width: 60px;
+    width: 70px;
     font-weight: bold;
     font-size: 14px;
-    color: dimgray;
+    color: gray;
     line-height: 40px;
 }
 
 .filter-bar button {
-    padding: 10px 20px;
+    padding: 10px 45px;
     margin-right: 10px;
     border: 1px solid silver;
-    background-color: white;
+    background-color: snow;
     border-radius: 20px;
     cursor: pointer;
     font-size: 18px;
+    color: black;
 }
 
 .filter-bar button:hover {
@@ -119,6 +142,7 @@ main {
 }
 
 #current-section {
+    color: black;
     float: left;
     font-size: 18px;
 }
@@ -176,6 +200,7 @@ main {
 }
 
 .card-title {
+    color: black;
     font-size: 15px;
     font-weight: bold;
     margin-bottom: 4px;
@@ -303,12 +328,12 @@ main {
 
 /* 하단 */
 footer {
-    background-color: white;
-    border-top: 1px solid lightgray;
+    background-color: transparent;
+  
     padding: 15px 0;
     text-align: center;
     font-size: 13px;
-    color: gray;
+    color: black;
     position: fixed;
     bottom: 0;
     width: 100%;
